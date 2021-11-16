@@ -10,3 +10,5 @@ On this page I will post some useful links related to the web browser control an
 # Pivottable.js
 * Homepage of Pivottable.js:
   * https://github.com/nicolaskruchten/pivottable
+* PivotTable.js examples:
+  * https://pivottable.js.org/examples/
