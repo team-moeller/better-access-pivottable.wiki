@@ -14,3 +14,5 @@ On this page I will post some useful links related to the web browser control an
   * https://pivottable.js.org/examples/
 * How to use pivottable.js
   * https://www.codewall.co.uk/an-epic-javascript-pivot-table-plugin-pivottable-js/
+* Pivottable libraries
+  * https://cdnjs.com/libraries/pivottable
