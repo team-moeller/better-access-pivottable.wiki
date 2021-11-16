@@ -1,4 +1,4 @@
-On this page I will post some useful links related to the web browser control and chart.js.
+On this page I will post some useful links related to the web browser control and pivottable.js.
 # Web browser control
 * Microsoft documentation WebBrowserControl object (Access):
   * https://docs.microsoft.com/en-us/office/vba/api/access.webbrowsercontrol
