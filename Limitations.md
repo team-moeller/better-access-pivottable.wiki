@@ -2,9 +2,9 @@ Unfortunately, we cannot use Better Access PivotTable in every desired situation
 This page shows in which situations Better Access PivotTable cannot be used.
 
 ## Continuous Form ##
-Better Access Chart cannot be used on a continuous form.  
+Better Access PivotTable cannot be used on a continuous form.  
 This is because the web browser control is not available on a continuous form.
 
 ## Reports ##
-Better Access Chart cannot be used on reports.  
+Better Access PivotTable cannot be used on reports.  
 This is because the web browser control is not available on a report.
