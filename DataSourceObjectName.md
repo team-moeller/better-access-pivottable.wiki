@@ -11,11 +11,11 @@ You can transfer the name of a table or a query as the DataSourceObject.
 
 ## Sample code:
 ```vba
-myChart.DataSourceObjectName = "tbl_Demo_Data"
+myPivot.DataSourceObjectName = "tbl_Demo_Data"
 ```
 or
 ```vba
-myChart.DataSourceObjectName = "qry_Demo_Data"
+myPivot.DataSourceObjectName = "qry_Demo_Data"
 ```
 
 ## Related to:
