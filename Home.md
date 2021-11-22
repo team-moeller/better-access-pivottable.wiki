@@ -1,5 +1,8 @@
 Welcome to the Better Access PivotTable wiki!
 
+## 📜 [Documentation](wiki/documentation)
+Visit the [documentation](wiki/documentation) to learn more about the available properties.
+
 ## 🔗 [Useful links](wiki/useful-links)
 Some [useful links](wiki/useful-links) to learn more about pivottable.js or the webbrowser control.
 
