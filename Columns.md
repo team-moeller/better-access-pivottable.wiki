@@ -9,7 +9,7 @@ With this property you can specify the columns that will be shown in the pivot t
 
 ## Sample code:
 ```vba
-myChart.Columns= "'Bundesland'"
+myPivot.Columns= "'Bundesland'"
 ```
 
 ## Related to:
