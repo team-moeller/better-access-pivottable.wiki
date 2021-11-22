@@ -9,7 +9,7 @@ With this property you can specify the rows that will be shown in the pivot tabl
 
 ## Sample code:
 ```vba
-myChart.Rows= "'ArtikelNr'"
+myPivot.Rows= "'ArtikelNr'"
 ```
 
 ## Related to:
