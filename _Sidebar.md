@@ -5,6 +5,7 @@
     * [Columns](columns)
     * [Control](control)
     * [DataSourceObjectName](datasourceobjectname)
+    * [IsInteractive](isinteractive)
     * [Rows](rows)
 * [Useful links](useful-links)
 * [Prerequisites](prerequisites-to-get-started)
