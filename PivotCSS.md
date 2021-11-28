@@ -14,7 +14,7 @@ This class contains the properties related to the pivot.css stylesheet.
 <br>
 
 ## Detailed description
-The following sections contains a detailed description of the properties and methods.
+The following sections contain a detailed description of the properties and methods.
 <br>
 <br>
 
