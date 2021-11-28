@@ -6,10 +6,10 @@ Base class for all classes dealing with scripts
     (Properties related to the pivot.js script)
 
   * [PivotCSS](pivotcss)<br>
-    (Some helper functions)
+    (Properties related to the pivot.css stylesheet)
 
   * [JQueryJS](jqueryjs)<br>
-    (Container for scripts references and their properties)
+    (Properties related to the jquery.js script)
 
   * [JQueryUI](jqueryui)<br>
-    (Container for scripts references and their properties)
+    (Properties related to the jquery-ui.js script)
