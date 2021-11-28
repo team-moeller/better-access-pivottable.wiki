@@ -2,7 +2,7 @@
 PivotCSS
 
 ## Purpose / Description
-This class contains the properties related to the pivot.css style sheet.
+This class contains the properties related to the pivot.css stylesheet.
 
 ## Methods
 * [SaveToDisk](#savetodisk)
