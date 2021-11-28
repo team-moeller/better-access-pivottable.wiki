@@ -5,7 +5,6 @@ PivotJS
 This class contains the properties related to the pivot.js script.
 
 ## Methods
-* Init
 * [SaveToDisk](#savetodisk)
 
 ## Properties
