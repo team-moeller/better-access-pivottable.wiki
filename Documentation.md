@@ -1,15 +1,10 @@
 This page gives an overview of the documentation for Better Access PivotTable.
 
-### Methods
-* [ShowPivot](showpivot)
+### Hierarchy of classes
+* [BetterAccessPivotTable](betteraccesspivottable)
 
-### Properties
-* [Columns](columns)
+  * [PivotTable](pivottable)&nbsp;&nbsp;&nbsp;(Properties and methods related to the pivot table)
 
-* [Control](control)
+  * [Helper](helper)&nbsp;&nbsp;&nbsp;(Some helper functions)
 
-* [DataSourceObjectName](datasourceobjectname)
-
-* [IsInteractive](isinteractive)
-
-* [Rows](rows)
+  * [Scripts](sripts)&nbsp;&nbsp;&nbsp;(Container for scripts references and their properties)
