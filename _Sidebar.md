@@ -1,5 +1,5 @@
 * [Documentation](documentation)
-  * [Methods](documentation#methods)
+  * [BetterAccessPivotTable](betteraccesspivottable)
     * [ShowPivot](showpivot)
   * [Properties](documentation#properties)
     * [Columns](columns)
