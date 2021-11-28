@@ -37,7 +37,7 @@ BAPT.Scripts.JQueryUI.SaveToDisk
 With this property you pass the url of the cdn of jquery-ui.js.
 
 ### Default value:
-https://cdnjs.cloudflare.com/ajax/libs/jquery/1.11.2/jquery.min.js
+https://cdnjs.cloudflare.com/ajax/libs/jqueryui/1.11.4/jquery-ui.min.js
 
 ### Sample code:
 ```vba
