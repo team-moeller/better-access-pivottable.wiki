@@ -6,7 +6,7 @@ This class contains the properties and methods directly related to the pivot tab
 
 ## Methods
 * Init
-* [ShowPivot](PivotTable#showpivot)
+* [ShowPivot](#showpivot)
 
 ## Properties
 * [Columns](PivotTable#columns)
