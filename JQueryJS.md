@@ -34,7 +34,7 @@ BAPT.Scripts.JQueryJS.SaveToDisk
 ## CDN
 
 ### Description:
-With this property you pass the url of the cdn of pivot.js.
+With this property you pass the url of the cdn of jquery.js.
 
 ### Default value:
 https://cdnjs.cloudflare.com/ajax/libs/jquery/1.11.2/jquery.min.js
