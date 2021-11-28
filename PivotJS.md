@@ -25,7 +25,7 @@ Calling this method saves the pivot.js file in the path of the database.
 
 ### Sample code:
 ```vba
-BAPT.Scripts.JQueryJS.SaveToDisk
+BAPT.Scripts.PivotJS.SaveToDisk
 ```
 
 ### Related to:
