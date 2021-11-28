@@ -9,5 +9,5 @@ This page gives an overview of the documentation for Better Access PivotTable.
   * [Helper](helper)<br>
     (Some helper functions)
 
-  * [Scripts](sripts)<br>
+  * [Scripts](scripts)<br>
     (Container for scripts references and their properties)
