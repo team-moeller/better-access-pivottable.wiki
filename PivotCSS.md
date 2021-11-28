@@ -79,7 +79,7 @@ CDN
 
 ## Sample code:
 ```vba
-BAPT.Scripts.PivotJS.Source = ptScriptSource.CDN
+BAPT.Scripts.PivotCSS.Source = ptScriptSource.CDN
 ```
 ## Related to:
 [CDN](#CDN), [PathFilename](#PathFilename)
