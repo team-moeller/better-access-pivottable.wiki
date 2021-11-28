@@ -2,7 +2,7 @@
 Base class from which all other classes are derived
 
 ### Synonym
-BPAT
+BAPT
 
 ### Sub classes
   * [PivotTable](pivottable)<br>
