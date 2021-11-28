@@ -6,10 +6,10 @@ This class contains the properties and methods directly related to the pivot tab
 
 ## Methods
 * Init
-* [ShowPivot](https://github.com/team-moeller/better-access-pivottable/wiki/PivotTable/_edit#showpivot)
+* [ShowPivot](PivotTable#showpivot)
 
 ## Properties
-* [Columns](PivotTable/_edit#columns)
+* [Columns](PivotTable#columns)
 * Control
 * DataSourceObjectName
 * IsInteractive
