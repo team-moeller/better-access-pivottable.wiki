@@ -24,7 +24,7 @@ The following sections contain a detailed description of the properties and meth
 ## ShowPivot
 
 ### Description:
-Calling this method creates the pivot table and displays it in the web browser control.
+Calling this method creates the pivot table and displays it in the webbrowser control.
 
 ### Sample code:
 ```vba
