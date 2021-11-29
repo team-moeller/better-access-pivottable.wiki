@@ -17,4 +17,4 @@ On this page I will post some useful links related to the web browser control an
 * Pivottable libraries
   * https://cdnjs.com/libraries/pivottable
 * Subtotal.js
-  * https://nagarajanchinnasamy.github.io/subtotal/examples/
+  * https://github.com/nagarajanchinnasamy/subtotal
