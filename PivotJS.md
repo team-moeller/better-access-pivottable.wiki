@@ -51,19 +51,19 @@ BAPT.Scripts.PivotJS.CDN = "https://cdnjs.cloudflare.com/ajax/libs/pivottable/2.
 ### Description:
 With this property you pass the path to the pivot.js file.
 
-## Default value:
+### Default value:
 CurrentProject.Path & "\pivot.min.js"
 
-## Sample code:
+### Sample code:
 ```vba
 BAPT.Scripts.PivotJS.PathFilename = CurrentProject.Path & "\pivot.min.js"
 ```
-## Related to:
+### Related to:
 [Source](#Source), [CDN](#CDN)
 
 ## Source
 
-## Description:
+### Description:
 With this property you can specify where the pivot.js file is located.
 
 Possible values are:
@@ -74,12 +74,12 @@ When you choose "CDN" then the url in the property [CDN](#CDN) is inserted to th
 
 When you choose "LocalFile" then the path and file name in the property [PathFilename](#PathFilename) is inserted to the html file.
 
-## Default value:
+### Default value:
 CDN
 
-## Sample code:
+### Sample code:
 ```vba
 BAPT.Scripts.PivotJS.Source = ptScriptSource.CDN
 ```
-## Related to:
+### Related to:
 [CDN](#CDN), [PathFilename](#PathFilename)
