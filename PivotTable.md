@@ -5,21 +5,36 @@ PivotTable
 This class contains the properties and methods directly related to the pivot table.
 
 ## Methods
-* Init
+* [Init](#init)
 * [ShowPivot](#showpivot)
 
 ## Properties
-* [Columns](PivotTable#columns)
-* [Control](PivotTable#control)
-* [DataSourceObjectName](PivotTable#datasourceobjectname)
-* [IsInteractive](PivotTable#isinteractive)
-* [Rows](PivotTable#rows)
+* [Columns](#columns)
+* [Control](#control)
+* [DataSourceObjectName](#datasourceobjectname)
+* [IsInteractive](#isinteractive)
+* [Rows](#rows)
 <br>
 
 ## Detailed description
 The following sections contain a detailed description of the properties and methods.
 <br>
 <br>
+## Init
+
+### Description:
+This method is called by via the BAPT__Factory, when a new instance of BAPT_PivotTable is created
+
+### Parameters
+- WebBrowserControl
+
+### Sample code:
+```vba
+myPivot.Init Me.ctlBrowser
+```
+
+### Related to:
+--
 
 ## ShowPivot
 
