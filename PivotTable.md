@@ -14,6 +14,7 @@ This class contains the properties and methods directly related to the pivot tab
 * [DataSourceObjectName](#datasourceobjectname)
 * [IsInteractive](#isinteractive)
 * [Rows](#rows)
+* [SaveHtmlFileForDebugging](#savehtmlfilefordebugging)
 <br>
 
 ## Detailed description
@@ -138,3 +139,21 @@ myPivot.Rows= "'ArtikelNr'"
 
 ### Related to:
 [Columns](PivotTable#columns)
+
+## SaveHtmlFileForDebugging
+
+### Description:
+When set to true the html string is saved in a file for debugging.<br>
+Path: Current Project<br>
+Filename: BetterAccessChart_{WebBrowserControlName}.html
+
+### Default value:
+False
+
+### Sample code:
+```vba
+myPivot.SaveHtmlFileForDebugging = True
+```
+
+### Related to:
+--
