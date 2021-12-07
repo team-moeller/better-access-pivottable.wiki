@@ -15,6 +15,7 @@ This class contains the properties and methods directly related to the pivot tab
 * [IsInteractive](#isinteractive)
 * [Rows](#rows)
 * [SaveHtmlFileForDebugging](#savehtmlfilefordebugging)
+* [ShowInBrowser](#showinbrowser)
 <br>
 
 ## Detailed description
@@ -153,6 +154,22 @@ False
 ### Sample code:
 ```vba
 myPivot.SaveHtmlFileForDebugging = True
+```
+
+### Related to:
+--
+
+## ShowInBrowser
+
+### Description:
+When set to true the internet explorer is launched and the pivot table is shown there
+
+### Default value:
+False
+
+### Sample code:
+```vba
+myPivot.ShowInBrowser = True
 ```
 
 ### Related to:
