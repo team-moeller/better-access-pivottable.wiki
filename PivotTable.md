@@ -162,7 +162,7 @@ myPivot.SaveHtmlFileForDebugging = True
 ## ShowInBrowser
 
 ### Description:
-When set to true the internet explorer is launched and the pivot table is shown there
+When set to true the internet explorer is launched and the pivot table is shown there.
 
 ### Default value:
 False
