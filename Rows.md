@@ -2,7 +2,7 @@
 Rows
 
 ## Purpose / Description
-This class contains methods and properties corresponding to rowss.
+This class contains methods and properties corresponding to rows.
 
 ## Methods
 * none
