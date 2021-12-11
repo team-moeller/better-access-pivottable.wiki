@@ -13,11 +13,9 @@ This class contains the properties and methods directly related to the pivot tab
 * [ShowPivot](#showpivot)
 
 ## Properties
-* [Columns](#columns)
 * [Control](#control)
 * [DataSourceObjectName](#datasourceobjectname)
 * [IsInteractive](#isinteractive)
-* [Rows](#rows)
 * [SaveHtmlFileForDebugging](#savehtmlfilefordebugging)
 * [ShowInBrowser](#showinbrowser)
 <br>
@@ -113,22 +111,6 @@ myPivot.IsInteractive= True
 
 ### Related to:
 --
-
-## Rows
-
-### Description:
-With this property you can specify the rows that will be shown in the pivot table.
-
-### Default value:
---
-
-### Sample code:
-```vba
-myPivot.Rows= "'ArtikelNr'"
-```
-
-### Related to:
-[Columns](PivotTable#columns)
 
 ## SaveHtmlFileForDebugging
 
