@@ -55,21 +55,6 @@ myPivot.ShowPivot
 ### Related to:
 --
 
-## Columns
-
-### Description:
-With this property you can specify the columns that will be shown in the pivot table.
-
-### Default value:
---
-
-### Sample code:
-```vba
-myPivot.Columns= "'Bundesland'"
-```
-
-### Related to:
-[Rows](PivotTable#rows)
 
 ## Control
 
