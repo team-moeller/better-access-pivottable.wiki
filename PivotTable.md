@@ -4,6 +4,10 @@ PivotTable
 ## Purpose / Description
 This class contains the properties and methods directly related to the pivot table.
 
+##Sub-Classes
+* [Rows](rows)
+* [Columns](columns)
+
 ## Methods
 * [Init](#init)
 * [ShowPivot](#showpivot)
