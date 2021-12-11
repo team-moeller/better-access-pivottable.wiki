@@ -1,6 +1,8 @@
 * [Documentation](documentation)
   * [BetterAccessPivotTable](betteraccesspivottable)
     * [PivotTable](pivottable)
+      * [Columns](columns)
+      * [Rows](rows)
     * [Helper](helper)
     * [Scripts](scripts)
       * [PivotJS](pivotjs)
