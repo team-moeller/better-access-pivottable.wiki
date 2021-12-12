@@ -9,7 +9,7 @@ This class contains methods and properties corresponding to columns.
 
 ## Properties
 * [Fields](#fields)
-* [ShowTotals](showtotals)
+* [ShowTotals](#showtotals)
 <br>
 
 ## Detailed description
