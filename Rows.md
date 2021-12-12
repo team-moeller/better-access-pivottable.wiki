@@ -35,7 +35,7 @@ myPivot.Columns= "Product ID"
 ## ShowTotals
 
 ### Description:
-With this property you can control wether the totals for the rowss are shown in the pivot table or not.
+With this property you can control whether the totals for the rows are shown in the pivot table or not.
 
 ### Default value:
 True
