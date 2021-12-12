@@ -47,4 +47,4 @@ myPivot.Columns.ShowTotals = True
 ```
 
 ### Related to:
---
+[Rows.ShowTotals](rows#showtotals)
