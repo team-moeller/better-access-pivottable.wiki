@@ -16,6 +16,22 @@ The following sections contain a detailed description of the properties and meth
 <br>
 <br>
 
+## ShowTotals
+
+### Description:
+With this property you can control wether the totals are shown in the pivot table.
+
+### Default value:
+True
+
+### Sample code:
+```vba
+myPivot.Columns.Fields = "State/Province"
+```
+
+### Related to:
+[Rows](rows)
+
 ## Fields
 
 ### Description:
@@ -26,8 +42,8 @@ With this property you can specify the columns that will be shown in the pivot t
 
 ### Sample code:
 ```vba
-myPivot.Columns= "State/Province"
+myPivot.Columns.ShowTotals = True
 ```
 
 ### Related to:
-[Rows](rows)
+--
