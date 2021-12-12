@@ -9,6 +9,7 @@ This class contains methods and properties corresponding to columns.
 
 ## Properties
 * [Fields](#fields)
+* [ShowTotals](showtotals)
 <br>
 
 ## Detailed description
@@ -16,13 +17,13 @@ The following sections contain a detailed description of the properties and meth
 <br>
 <br>
 
-## ShowTotals
+## Fields
 
 ### Description:
-With this property you can control wether the totals are shown in the pivot table.
+With this property you can specify the columns that will be shown in the pivot table.
 
 ### Default value:
-True
+--
 
 ### Sample code:
 ```vba
@@ -32,13 +33,13 @@ myPivot.Columns.Fields = "State/Province"
 ### Related to:
 [Rows](rows)
 
-## Fields
+## ShowTotals
 
 ### Description:
-With this property you can specify the columns that will be shown in the pivot table.
+With this property you can control wether the totals for the columns are shown in the pivot table or not.
 
 ### Default value:
---
+True
 
 ### Sample code:
 ```vba
