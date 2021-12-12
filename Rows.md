@@ -29,21 +29,21 @@ With this property you can specify the rows that will be shown in the pivot tabl
 ```vba
 myPivot.Columns= "Product ID"
 ```
+### Related to:
+[Columns](columns)
 
 ## ShowTotals
 
 ### Description:
-With this property you can control wether the totals for the columns are shown in the pivot table or not.
+With this property you can control wether the totals for the rowss are shown in the pivot table or not.
 
 ### Default value:
 True
 
 ### Sample code:
 ```vba
-myPivot.Columns.ShowTotals = True
+myPivot.Rows.ShowTotals = True
 ```
 
 ### Related to:
---
-### Related to:
-[Columns](columns)
+[Columns.ShowTotals](columns#showtotals)
