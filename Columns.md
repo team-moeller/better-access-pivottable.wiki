@@ -31,12 +31,12 @@ myPivot.Columns.Fields = "State/Province"
 ```
 
 ### Related to:
-[Rows](rows)
+[Rows.Fields](rows#fields)
 
 ## ShowTotals
 
 ### Description:
-With this property you can control wether the totals for the columns are shown in the pivot table or not.
+With this property you can control whether the totals for the columns are shown in the pivot table or not.
 
 ### Default value:
 True
