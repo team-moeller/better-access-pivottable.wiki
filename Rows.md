@@ -30,7 +30,7 @@ With this property you can specify the rows that will be shown in the pivot tabl
 myPivot.Columns= "Product ID"
 ```
 ### Related to:
-[Columns](columns)
+[Columns.Fields](columns#fields)
 
 ## ShowTotals
 
