@@ -56,17 +56,51 @@ myPivot.ShowPivot
 --
 
 
-## Control
+## ShowInBrowser
 
 ### Description:
-In this property you pass a reference to the web browser control in which the pivot table is to be displayed.
+When set to true the internet explorer is launched and the pivot table is shown there.
+
+### Default value:
+False
+
+### Sample code:
+```vba
+myPivot.ShowInBrowser = True
+```
+
+### Related to:
+--
+
+
+## Aggregator
+
+### Description:
+Name of the function which is applied to the pivottable.
+
+### Default value:
+Count
+
+### Sample code:
+```vba
+Set myPivot.Aggregator = "Sum"
+```
+
+### Related to:
+--
+
+
+## AggregatorField
+
+### Description:
+Name of the field on which the function is applied.
 
 ### Default value:
 --
 
 ### Sample code:
 ```vba
-Set myPivot.Control = Me.ctlWebbrowser
+Set myPivot.AggregatorField = "ExtendedPrice"
 ```
 
 ### Related to:
@@ -94,6 +128,7 @@ myPivot.DataSourceObjectName = "qry_Demo_Data"
 ### Related to:
 --
 
+
 ## IsInteractive
 
 ### Description:
@@ -114,6 +149,7 @@ myPivot.IsInteractive= True
 ### Related to:
 --
 
+
 ## SaveHtmlFileForDebugging
 
 ### Description:
@@ -131,6 +167,7 @@ myPivot.SaveHtmlFileForDebugging = True
 
 ### Related to:
 --
+
 
 ## ShowInBrowser
 
