@@ -87,7 +87,7 @@ Set myPivot.Aggregator = "Sum"
 ```
 
 ### Related to:
---
+[AggregatorField](#aggregatorfield)
 
 
 ## AggregatorField
@@ -104,7 +104,8 @@ Set myPivot.AggregatorField = "ExtendedPrice"
 ```
 
 ### Related to:
---
+[Aggregator](#aggregator)
+
 
 ## DataSourceObjectName
 
