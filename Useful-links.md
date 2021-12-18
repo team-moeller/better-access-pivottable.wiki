@@ -6,6 +6,8 @@ On this page I will post some useful links related to the web browser control an
   * https://www.devhut.net/2019/10/18/everything-you-never-wanted-to-know-about-the-access-webbrowser-control/
 * MS Access – Improved Charting:
   * https://www.devhut.net/2019/10/10/ms-access-improved-charting/
+* Mark of the web
+  * https://docs.microsoft.com/en-us/previous-versions/windows/internet-explorer/ie-developer/compatibility/ms537628(v=vs.85)
 
 # Pivottable.js
 * Homepage of Pivottable.js:
