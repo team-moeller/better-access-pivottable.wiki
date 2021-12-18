@@ -13,6 +13,8 @@ This class contains the properties and methods directly related to the pivot tab
 * [ShowPivot](#showpivot)
 
 ## Properties
+* [Aggregator](#aggregator)
+* [AggregatorField](#aggregatorfield)
 * [Control](#control)
 * [DataSourceObjectName](#datasourceobjectname)
 * [IsInteractive](#isinteractive)
