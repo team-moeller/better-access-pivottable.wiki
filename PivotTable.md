@@ -18,6 +18,7 @@ This class contains the properties and methods directly related to the pivot tab
 * [Control](#control)
 * [DataSourceObjectName](#datasourceobjectname)
 * [IsInteractive](#isinteractive)
+* [RendererName](#renderername)
 * [SaveHtmlFileForDebugging](#savehtmlfilefordebugging)
 * [ShowInBrowser](#showinbrowser)
 <br>
@@ -149,6 +150,23 @@ myPivot.IsInteractive= True
 
 ### Related to:
 --
+
+
+## RendererName
+
+### Description:
+Specifies how the pivotable is rendered.
+
+### Default value:
+Table
+
+### Sample code:
+```vba
+Set myPivot.RendererName = "Heatmap"
+```
+
+### Related to:
+---
 
 
 ## SaveHtmlFileForDebugging
