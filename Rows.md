@@ -37,6 +37,7 @@ myPivot.Columns= "Product ID"
 
 ### Description:
 With this property you can control the sort order of the rows.
+
 Possible values:
 - key_a_to_z
 - value_a_to_z
