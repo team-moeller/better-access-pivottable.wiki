@@ -9,6 +9,7 @@ This class contains methods and properties corresponding to columns.
 
 ## Properties
 * [Fields](#fields)
+* [Order](#order)
 * [ShowTotals](#showtotals)
 <br>
 
@@ -32,6 +33,27 @@ myPivot.Columns.Fields = "State/Province"
 
 ### Related to:
 [Rows.Fields](rows#fields)
+
+## Order
+
+### Description:
+With this property you can control the sort order of the columns.
+
+### Possible values:
+- key_a_to_z
+- value_a_to_z
+- value_z_to_a
+
+### Default value:
+key_a_to_z
+
+### Sample code:
+```vba
+myPivot.Columns.Order = key_a_to_z
+```
+
+### Related to:
+[Rows.Order](rows#order)
 
 ## ShowTotals
 
