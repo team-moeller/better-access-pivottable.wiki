@@ -10,6 +10,7 @@ This class contains the properties and methods directly related to the pivot tab
 
 ## Methods
 * [Init](#init)
+* [ShowInBrowser](#showinbrowser)
 * [ShowPivot](#showpivot)
 
 ## Properties
@@ -20,60 +21,12 @@ This class contains the properties and methods directly related to the pivot tab
 * [IsInteractive](#isinteractive)
 * [RendererName](#renderername)
 * [SaveHtmlFileForDebugging](#savehtmlfilefordebugging)
-* [ShowInBrowser](#showinbrowser)
 <br>
 
 ## Detailed description
 The following sections contain a detailed description of the properties and methods.
 <br>
 <br>
-## Init
-
-### Description:
-This method is called by via the BAPT__Factory, when a new instance of BAPT_PivotTable is created
-
-### Parameters
-- WebBrowserControl
-
-### Sample code:
-```vba
-myPivot.Init Me.ctlBrowser
-```
-
-### Related to:
---
-
-## ShowPivot
-
-### Description:
-Calling this method creates the pivot table and displays it in the webbrowser control.
-
-### Sample code:
-```vba
-myPivot.ShowPivot
-```
-
-### Related to:
---
-
-
-## ShowInBrowser
-
-### Description:
-When set to true the internet explorer is launched and the pivot table is shown there.
-
-### Default value:
-False
-
-### Sample code:
-```vba
-myPivot.ShowInBrowser = True
-```
-
-### Related to:
---
-
-
 ## Aggregator
 
 ### Description:
@@ -125,6 +78,23 @@ myPivot.DataSourceObjectName = "tbl_Demo_Data"
 or
 ```vba
 myPivot.DataSourceObjectName = "qry_Demo_Data"
+```
+
+### Related to:
+--
+
+
+## Init
+
+### Description:
+This method is called by via the BAPT__Factory, when a new instance of BAPT_PivotTable is created
+
+### Parameters
+- WebBrowserControl
+
+### Sample code:
+```vba
+myPivot.Init Me.ctlBrowser
 ```
 
 ### Related to:
@@ -191,15 +161,26 @@ myPivot.SaveHtmlFileForDebugging = True
 ## ShowInBrowser
 
 ### Description:
-When set to true the internet explorer is launched and the pivot table is shown there.
-
-### Default value:
-False
+Calling this method creates the pivot table and displays it in the default browser.
 
 ### Sample code:
 ```vba
-myPivot.ShowInBrowser = True
+myPivot.ShowInBrowser
 ```
 
 ### Related to:
---
+[ShowPivot](#showpivot)
+
+
+## ShowPivot
+
+### Description:
+Calling this method creates the pivot table and displays it in the webbrowser control.
+
+### Sample code:
+```vba
+myPivot.ShowPivot
+```
+
+### Related to:
+[ShowInBrowser](#showinbrowser)
