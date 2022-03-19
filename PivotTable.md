@@ -180,7 +180,7 @@ myPivot.SaveHtmlFileForDebugging = True
 ## ShowPivot
 
 ### Description:
-Calling this method creates the pivot table and displays it in the webbrowser control.
+Calling this method creates the pivot table and displays it in the control specified via "DisplayIn" property.
 
 ### Sample code:
 ```vba
