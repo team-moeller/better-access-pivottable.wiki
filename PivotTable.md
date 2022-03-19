@@ -18,6 +18,7 @@ This class contains the properties and methods directly related to the pivot tab
 * [AggregatorField](#aggregatorfield)
 * [Control](#control)
 * [DataSourceObjectName](#datasourceobjectname)
+* [DisplayIn](#displayin)
 * [IsInteractive](#isinteractive)
 * [RendererName](#renderername)
 * [SaveHtmlFileForDebugging](#savehtmlfilefordebugging)
@@ -82,6 +83,25 @@ myPivot.DataSourceObjectName = "qry_Demo_Data"
 
 ### Related to:
 --
+
+## DisplayIn
+
+### Description:
+Here you can specify where the pivot table is shown.
+The following values are available:
+* chWebBrowserControl
+* chSystemBrowser
+
+### Default value:
+chWebbrowserControl
+
+### Sample code:
+```vba
+myPivot.DisplayIn = chDisplayIn.chWebbrowserControl
+```
+
+### Related to:
+[ShowPivot](#showpivot)
 
 
 ## Init
@@ -158,20 +178,6 @@ myPivot.SaveHtmlFileForDebugging = True
 --
 
 
-## ShowInBrowser
-
-### Description:
-Calling this method creates the pivot table and displays it in the default browser.
-
-### Sample code:
-```vba
-myPivot.ShowInBrowser
-```
-
-### Related to:
-[ShowPivot](#showpivot)
-
-
 ## ShowPivot
 
 ### Description:
@@ -183,4 +189,4 @@ myPivot.ShowPivot
 ```
 
 ### Related to:
-[ShowInBrowser](#showinbrowser)
+[DisplayIn](#displayin)
