@@ -10,7 +10,6 @@ This class contains the properties and methods directly related to the pivot tab
 
 ## Methods
 * [Init](#init)
-* [ShowInBrowser](#showinbrowser)
 * [ShowPivot](#showpivot)
 
 ## Properties
