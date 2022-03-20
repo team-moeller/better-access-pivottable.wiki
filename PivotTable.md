@@ -77,7 +77,7 @@ Set myPivot.Control = Me.ctlWebbrowser
 ```
 
 ### Related to:
---
+[WebBrowserActiveX](#webbrowseractivex), [WebBrowserControl](#webbrowsercontrol)
 
 
 ## DataSourceObjectName
@@ -226,7 +226,7 @@ Set myPivot.WebBrowserActiveX= Me.ctlWebbrowserActiveX
 ```
 
 ### Related to:
-[DisplayIn](#displayin), [Control](#control)
+[DisplayIn](#displayin), [Control](#control), [WebBrowserControl](#webbrowsercontrol)
 
 
 ## WebBrowserControl
@@ -244,4 +244,4 @@ Set myPivot.WebBrowserControl= Me.ctlWebbrowser
 ```
 
 ### Related to:
-[DisplayIn](#displayin), [Control](#control)
+[DisplayIn](#displayin), [Control](#control), [WebBrowserActiveX](#webbrowseractivex)
