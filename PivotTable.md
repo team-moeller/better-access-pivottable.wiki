@@ -120,7 +120,7 @@ myPivot.DisplayIn = chDisplayIn.chWebbrowserControl
 ```
 
 ### Related to:
-[ShowPivot](#showpivot)
+[ShowPivot](#showpivot), [Control](#control)
 
 
 ## Init
@@ -226,7 +226,7 @@ Set myPivot.WebBrowserActiveX= Me.ctlWebbrowserActiveX
 ```
 
 ### Related to:
-[DisplayIn](#displayin)
+[DisplayIn](#displayin), [Control](#control)
 
 
 ## WebBrowserControl
@@ -244,4 +244,4 @@ Set myPivot.WebBrowserControl= Me.ctlWebbrowser
 ```
 
 ### Related to:
-[DisplayIn](#displayin)
+[DisplayIn](#displayin), [Control](#control)
