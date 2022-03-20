@@ -21,6 +21,8 @@ This class contains the properties and methods directly related to the pivot tab
 * [IsInteractive](#isinteractive)
 * [RendererName](#renderername)
 * [SaveHtmlFileForDebugging](#savehtmlfilefordebugging)
+* [WebBrowserActiveX](#webbrowseractivex)
+* [WebBrowserControl](#webbrowsercontrol)
 <br>
 
 ## Detailed description
@@ -203,6 +205,42 @@ Calling this method creates the pivot table and displays it in the control speci
 ### Sample code:
 ```vba
 myPivot.ShowPivot
+```
+
+### Related to:
+[DisplayIn](#displayin)
+
+
+## WebBrowserActiveX
+
+### Description:
+In this property you pass a reference to the web browser activex control in which the pivot table is to be displayed.<br>
+By setting this property the value for the property [DisplayIn](#displayin) is set to "chWebBrowserActiveX".
+
+### Default value:
+--
+
+### Sample code:
+```vba
+Set myPivot.WebBrowserActiveX= Me.ctlWebbrowserActiveX
+```
+
+### Related to:
+[DisplayIn](#displayin)
+
+
+## WebBrowserControl
+
+### Description:
+In this property you pass a reference to the web browser control in which the pivot table is to be displayed.<br>
+By setting this property the value for the property [DisplayIn](#displayin) is set to "chWebBrowserControl".
+
+### Default value:
+--
+
+### Sample code:
+```vba
+Set myPivot.WebBrowserControl= Me.ctlWebbrowser
 ```
 
 ### Related to:
