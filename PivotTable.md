@@ -60,6 +60,23 @@ Set myPivot.AggregatorField = "ExtendedPrice"
 ### Related to:
 [Aggregator](#aggregator)
 
+## Control
+
+### Description:
+This property is write only.<br>
+This property accepts an object and assigns that control to the appropriate property according to its type.
+
+### Default value:
+--
+
+### Sample code:
+```vba
+Set myPivot.Control = Me.ctlWebbrowser
+```
+
+### Related to:
+--
+
 
 ## DataSourceObjectName
 
