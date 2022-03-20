@@ -89,6 +89,7 @@ myPivot.DataSourceObjectName = "qry_Demo_Data"
 Here you can specify where the pivot table is shown.
 The following values are available:
 * chWebBrowserControl
+* chWebBrowserActiveX
 * chSystemBrowser
 
 ### Default value:
