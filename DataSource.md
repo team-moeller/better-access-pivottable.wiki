@@ -25,15 +25,13 @@ Calling this method, you can init the data source with some optional parameters.
 ### Parameters
 * DataSourceType :: Type of data source
 * DataSource  :: Data source object
-* [DataFieldNames](#datafieldnames)  :: List of fieldnames containing the data
-* [LabelFieldName](#labelfieldname)  :: Fieldname containing the label information
 
 ### Default value:
 --
 
 ### Sample code:
 ```vba
-myChart.Chart.DataSource.Init (dstTableName, "tbl_DemoData")
+myPivot.DataSource.Init (dstTableName, "tbl_DemoData")
 ```
 
 ### Related to:
