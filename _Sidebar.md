@@ -2,6 +2,7 @@
   * [BetterAccessPivotTable](betteraccesspivottable)
     * [PivotTable](pivottable)
       * [Columns](columns)
+      * [DataSource](datasource)
       * [Rows](rows)
     * [Helper](helper)
     * [Scripts](scripts)
