@@ -6,6 +6,7 @@ This class contains the properties and methods directly related to the pivot tab
 
 ## Sub-Classes
 * [Columns](columns)
+* [DataSource](datasource)
 * [Rows](rows)
 
 ## Methods
@@ -16,7 +17,6 @@ This class contains the properties and methods directly related to the pivot tab
 * [Aggregator](#aggregator)
 * [AggregatorField](#aggregatorfield)
 * [Control](#control)
-* [DataSourceObjectName](#datasourceobjectname)
 * [DisplayIn](#displayin)
 * [IsInteractive](#isinteractive)
 * [RendererName](#renderername)
@@ -79,28 +79,6 @@ Set myPivot.Control = Me.ctlWebbrowser
 ### Related to:
 [WebBrowserActiveX](#webbrowseractivex), [WebBrowserControl](#webbrowsercontrol)
 
-
-## DataSourceObjectName
-
-### Description:
-With this property you pass the name of an object that contains the data to be displayed in the pivot table.
-
-You can transfer the name of a table or a query as the DataSourceObject.
-
-### Default value:
---
-
-### Sample code:
-```vba
-myPivot.DataSourceObjectName = "tbl_Demo_Data"
-```
-or
-```vba
-myPivot.DataSourceObjectName = "qry_Demo_Data"
-```
-
-### Related to:
---
 
 ## DisplayIn
 
