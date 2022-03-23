@@ -41,7 +41,7 @@ myChart.Chart.DataSource.Init (dstTableName, "tbl_DemoData")
 ## ObjectName
 
 ### Description:
-With this property you pass the name of an object that contains the data to be displayed in the chart.
+With this property you pass the name of an object that contains the data to be displayed in the pivot table.
 
 You can transfer the name of a table or a query as the ObjectName.
 
