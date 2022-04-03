@@ -6,6 +6,7 @@ This class contains methods and properties corresponding to the data source for 
 
 ## Methods
 * [Init](#init)
+* [UseDemoData](#usedemodata)
 
 ## Properties
 * [ObjectName](#objectname)
@@ -36,6 +37,8 @@ myPivot.DataSource.Init (dstTableName, "tbl_DemoData")
 
 ### Related to:
 ---
+
+
 ## ObjectName
 
 ### Description:
@@ -91,3 +94,23 @@ myPivot.DataSource.SQLStatement = "Select * from tbl_DemoData"
 
 ### Related to:
 [ObjectName](#ObjectName), [Recordset](#Recordset)
+
+
+## UseDemoData
+
+### Description:
+Calling this method, you can some demo data for the data source.
+
+### Parameters
+--
+
+### Default value:
+--
+
+### Sample code:
+```vba
+myPivot.DataSource.UseDemoData
+```
+
+### Related to:
+---
