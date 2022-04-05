@@ -21,7 +21,7 @@ The following sections contain a detailed description of the properties and meth
 ## CDN
 
 ### Description:
-With this property you pass the url of the cdn of pivot.js.
+With this property you pass the url of the cdn of the localization file.
 
 ### Default value:
 --
