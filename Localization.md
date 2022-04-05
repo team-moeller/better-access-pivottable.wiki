@@ -56,11 +56,11 @@ myPivot.Localization.Locale = "de"
 With this property you pass the path to the localization file.
 
 ### Default value:
-CurrentProject.Path & "\pivot.min.js"
+--
 
 ### Sample code:
 ```vba
-myPivot.Localization.PathFilename = CurrentProject.Path & "\pivot.min.js"
+myPivot.Localization.PathFilename = CurrentProject.Path & "\pivot.de.min.js"
 ```
 ### Related to:
 [Source](#Source), [CDN](#CDN)
