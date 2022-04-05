@@ -7,6 +7,7 @@ This class contains the properties and methods directly related to the pivot tab
 ## Sub-Classes
 * [Columns](columns)
 * [DataSource](datasource)
+* [Localization](localization)
 * [Rows](rows)
 
 ## Methods
