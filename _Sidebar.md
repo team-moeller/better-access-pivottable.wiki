@@ -3,6 +3,7 @@
     * [PivotTable](pivottable)
       * [Columns](columns)
       * [DataSource](datasource)
+      * [Localization](localization)
       * [Rows](rows)
     * [Helper](helper)
     * [Scripts](scripts)
