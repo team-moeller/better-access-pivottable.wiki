@@ -1,14 +1,15 @@
 ## Class name
-PivotJS
+Localization
 
 ## Purpose / Description
 This class contains the properties related to the localization and the related script.
 
 ## Methods
-* [](#)
+* none
 
 ## Properties
 * [CDN](#cdn)
+* [Locale](#locale)
 * [PathFileName](#pathfilename)
 * [Source](#source)
 <br>
@@ -17,23 +18,6 @@ This class contains the properties related to the localization and the related s
 The following sections contain a detailed description of the properties and methods.
 <br>
 <br>
-
-## Locale
-
-### Description:
-This property controls the localization.
-
-### Default value:
-{empty} what leads to "en"
-
-### Sample code:
-```vba
-myPivot.Localization.Locale = "de"
-```
-
-### Related to:
---
-
 ## CDN
 
 ### Description:
@@ -48,6 +32,23 @@ myPivot.Localization.CDN = "https://cdnjs.cloudflare.com/ajax/libs/pivottable/2.
 ```
 ### Related to:
 [Source](#Source), [PathFilename](#PathFilename)
+
+## Locale
+
+### Description:
+This property controls the localization.
+
+### Default value:
+{empty} resulting in "en"
+
+### Sample code:
+```vba
+myPivot.Localization.Locale = "de"
+```
+
+### Related to:
+--
+
 
 ## PathFilename
 
