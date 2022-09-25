@@ -13,4 +13,4 @@ Learn more about [prerequisites to get started](wiki/Prerequisites-to-get-starte
 Some information if you want to contribute to this project.
 
 ## ⛔ [Limitations](limitations)
-This page shows in which situations Better Access Charts cannot be used.
+This page shows in which situations Better Access PivotTable cannot be used.
