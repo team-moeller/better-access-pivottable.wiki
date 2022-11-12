@@ -7,6 +7,8 @@
       * [Rows](rows)
       * [Styles](styles)
         * [Attr](attr)
+          * [Background](background)
+          * [Font](font)
     * [Helper](helper)
     * [Scripts](scripts)
       * [PivotJS](pivotjs)
