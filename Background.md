@@ -39,7 +39,7 @@ myPivot.Styles.Default.Background.Color = "red"
 ### Related to:
 [Opacity](#opacity)
 
-## Family
+## Opacity
 
 ### Description:
 With this property you can specify the opacity of the background color.
