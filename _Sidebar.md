@@ -5,6 +5,7 @@
       * [DataSource](datasource)
       * [Localization](localization)
       * [Rows](rows)
+      * [Styles](styles)
     * [Helper](helper)
     * [Scripts](scripts)
       * [PivotJS](pivotjs)
