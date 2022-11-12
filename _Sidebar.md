@@ -6,6 +6,7 @@
       * [Localization](localization)
       * [Rows](rows)
       * [Styles](styles)
+        * [Attr](attr)
     * [Helper](helper)
     * [Scripts](scripts)
       * [PivotJS](pivotjs)
